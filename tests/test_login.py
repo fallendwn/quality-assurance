@@ -22,7 +22,10 @@ def test_login():
         sleep(3)
         wait.until(EC.url_contains("/secure"))
 
-        assert "/secure" in driver.current_url
+        logout_button = wait.until(EC.element_to_be_clicable((By.CSS_SELECTOR, ".button.secondary.radius")))
+        logout_button.send_keys(Keys.ENTER)
+        sleep(3)
+        assert "/login" in driver.current_url
 
         print("Login test passed!")
     except:
