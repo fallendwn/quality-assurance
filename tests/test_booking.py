@@ -10,7 +10,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 def test_booking():
     try:
         driver = webdriver.Chrome()
-        wait = WebDriverWait.until(driver, 15)
+        wait = WebDriverWait(driver, 15)
         random_dep_ind = randint(0,6)
         random_dest_city = randint(0,6)
         driver.get("https://blazedemo.com")

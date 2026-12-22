@@ -10,7 +10,7 @@ def test_search():
 
     try:
         driver = webdriver.Chrome()
-        wait = WebDriverWait.until(driver, 15)
+        wait = WebDriverWait(driver, 15)
         driver.get("https://youtube.com")
 
         element = wait.until(

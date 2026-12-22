@@ -8,7 +8,7 @@ from selenium.webdriver.support.ui import WebDriverWait
 def test_login():
     try:
         driver = webdriver.Chrome()
-        wait = WebDriverWait.until(driver, 15)
+        wait = WebDriverWait(driver, 15)
         driver.get("https://the-internet.herokuapp.com/login")
         username = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "#username"))) 
         password = wait.until(EC.element_to_be_clickable((By.CSS_SELECTOR, "#password")))
